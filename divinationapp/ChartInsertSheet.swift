@@ -35,7 +35,7 @@ struct ChartInsertSheet: View {
     @State private var changed: Hexagram?
 
     // 梅花易数（时间 / 数字 / 指定起卦）
-    @State private var moment = DateInputModel(years: 1950...2060, initial: .now())
+    @State private var moment = DateInputModel(years: HistoricalCalendar.baziYears, initial: .now())
     @State private var meihuaInput = MeihuaInput()
     @State private var meihuaTimeSource: TimeSource = .solar
     @State private var meihuaPicked: DateParts?       // 四柱反推选中的时刻

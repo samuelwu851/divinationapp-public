@@ -27,7 +27,7 @@ final class BaziPageState {
 
 @Observable
 final class MeihuaPageState {
-    var date = DateInputModel(years: 1950...2060, initial: .now())
+    var date = DateInputModel(years: HistoricalCalendar.baziYears, initial: .now())
     var input = MeihuaInput()          // 起卦法 + 数字 / 指定的卦
     var timeSource: TimeSource = .solar
     var pickedTime: DateParts?         // 四柱反推选中的时刻
